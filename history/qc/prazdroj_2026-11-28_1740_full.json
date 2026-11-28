@@ -1,0 +1,50 @@
+{
+ "run": "2026-11-28 17:40 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 657,
+ "raw_rows": 62618,
+ "incomplete_lists": [
+  "apple (200/439)",
+  "česká (1976/3724)",
+  "české (801/3774)",
+  "český (1984/3544)",
+  "nápoj (989/993)",
+  "nápoje (863/866)",
+  "ochucené (1184/1188)",
+  "ovocné (1052/1055)",
+  "ovocný (974/977)",
+  "pro ženy (294/297)"
+ ],
+ "failed": [],
+ "retried": [
+  "nefiltr",
+  "pivo výčepní"
+ ],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "ochucené pivo",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ],
+   [
+    "černé pivo",
+    0
+   ]
+  ]
+ }
+}
