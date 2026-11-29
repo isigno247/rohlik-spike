@@ -1,0 +1,43 @@
+{
+ "run": "2026-11-29 17:46 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63861,
+ "incomplete_lists": [
+  "5 l (423/426)",
+  "česká (1988/3723)",
+  "české (1982/3773)",
+  "český (1988/3543)",
+  "nápoj (990/993)",
+  "s alkoholem (200/298)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "pivo",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ],
+   [
+    "černé pivo",
+    0
+   ]
+  ]
+ }
+}
