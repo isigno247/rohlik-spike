@@ -1,0 +1,46 @@
+{
+ "run": "2026-11-30 21:54 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 64031,
+ "incomplete_lists": [
+  "5 l (417/420)",
+  "česká (1968/3714)",
+  "české (1946/3762)",
+  "český (1984/3533)",
+  "ochucené (1191/1195)",
+  "ovocná (969/973)",
+  "ovocné (1047/1054)",
+  "ovocný (975/978)",
+  "speciál (560/563)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ]
+  ]
+ }
+}
