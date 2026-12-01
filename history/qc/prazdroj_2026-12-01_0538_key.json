@@ -1,0 +1,36 @@
+{
+ "run": "2026-12-01 05:38 key",
+ "warehouse": 8791,
+ "queries": 21,
+ "searches": 42,
+ "raw_rows": 4512,
+ "incomplete_lists": [],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "nealko",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "světlé pivo",
+    1
+   ],
+   [
+    "birell",
+    0
+   ]
+  ]
+ }
+}
