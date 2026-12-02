@@ -1,0 +1,46 @@
+{
+ "run": "2026-12-02 06:29 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 64117,
+ "incomplete_lists": [
+  "česká (1979/3714)",
+  "české (1959/3763)",
+  "český (1983/3533)",
+  "grilování (627/630)",
+  "ochucené (1191/1196)",
+  "ovocná (970/974)",
+  "ovocné (1047/1053)",
+  "speciál (559/563)",
+  "vánoce (843/846)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "nealko pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ],
+   [
+    "plzeň",
+    1
+   ],
+   [
+    "radler",
+    1
+   ],
+   [
+    "světlé pivo",
+    1
+   ]
+  ]
+ }
+}
