@@ -227,8 +227,10 @@ const baStats = id => {
   const s = {};
   for (const r of posOn(id)) {
     if (r.kw_status === 'not linked') continue;
-    const o = num(r.org_pos); if (o == null) continue;          // organic only: shown only as an ad is not coverage
-    const x = s[r.pid] ??= { neu: new Set(), cur: new Set(), pos: {} };
+    const x = s[r.pid] ??= { neu: new Set(), cur: new Set(), pos: {}, adNeu: new Set(), adCur: new Set() };
+    const o = num(r.org_pos);
+    // SKU shown only in Prazdroj's own sponsored slot: Rohlík hides it organically, so the pair cannot be measured in this run
+    if (o == null) { if (r.sponsored === '1') (r.kw_status === 'current' ? x.adCur : x.adNeu).add(r.keyword); continue; }
     if (r.kw_status === 'current') { x.cur.add(r.keyword); continue; }
     x.neu.add(r.keyword); (x.pos[r.keyword] ??= []).push(o);   // positions on suggested keywords only
   }
@@ -244,7 +246,8 @@ for (const pid of cfg.skuList.map(([p]) => String(p))) {
   const pre = pairs(preS), post = pairs(postS);
   const stable = postS.length ? Object.keys(post).filter(k => pre[k]) : Object.keys(pre);
   const bMed = median(stable.flatMap(k => pre[k])), pMed = postS.length ? median(stable.flatMap(k => post[k])) : null;
-  out.push(['ba', D, pid, a.neu, cnt(preS, 'neu'), cnt(postS, 'neu'), bMed, pMed, a.cur, cnt(preS, 'cur'), cnt(postS, 'cur')]);
+  // c10/c11 = suggested pairs in own ad (avg per run, before/after): excluded from the coverage denominator on the page
+  out.push(['ba', D, pid, a.neu, cnt(preS, 'neu'), cnt(postS, 'neu'), bMed, pMed, a.cur, cnt(preS, 'cur'), cnt(postS, 'cur'), cnt(preS, 'adNeu'), cnt(postS, 'adNeu')]);
 }
 out.push(['bag', D, G || '', preRuns.length, postRuns.length]);
 for (const g of cfg.golive || []) out.push(['gl', g.date, (g.keywords || []).length, (g.pids || []).length, g.note || '']);
