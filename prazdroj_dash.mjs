@@ -458,6 +458,45 @@ else { code = 'algoritmus'; detail = 'bez měřitelné příčiny – pravděpod
   }
 }
 
+// kh – heatmap: Prazdroj share of the first 12 tiles per main query (segment 'key', as tile 1) and full run, organic and sponsored
+{
+  const hr = runs.filter(d => kwOn(d).some(r => segOf(r) === 'key' && has(r.sos12_org)));
+  zl.push(['khr', D, hr.join('|')]);
+  const kq = [...new Set(hr.flatMap(d => kwOn(d).filter(r => segOf(r) === 'key' && BASE.has(r.keyword)).map(r => r.keyword)))];
+  for (const k of kq) {
+    const by = Object.fromEntries(hr.map(d => [d, kwOn(d).find(r => r.keyword === k)]));
+    const ser = c => hr.map(d => { const r = by[d]; return r && has(r[c]) && num(r.total_hits) > 0 ? r3(num(r[c])) : ''; }).join(',');
+    zl.push(['kh', D, k, ser('sos12_org'), ser('sos12_ad')]);
+  }
+}
+// cs – who fills the first screen: share of the first 12 tiles (incl. sponsored) on the main queries by brand, per full run,
+//      from the raw full result lists (history/raw, since 24 Nov). Prazdroj brands together, top 8 competitors, rest = Ostatní
+{
+  const keyQ = new Set(cfg.keywords.filter(([k, , , , key]) => key && !brandRx.test(k)).map(([k]) => k));
+  const files = fs.existsSync('history/raw') ? fs.readdirSync('history/raw').filter(f => /_full\.csv\.gz$/.test(f)).sort() : [];
+  const per = [];
+  for (const f of files) {
+    const m = f.match(/_(\d{4}-\d{2}-\d{2})_(\d{2})(\d{2})_full/); if (!m) continue;
+    const rows = parse(zlib.gunzipSync(fs.readFileSync('history/raw/' + f)).toString('utf8'));
+    const ses = {}; rows.forEach(x => { if (keyQ.has(x.query)) ses[x.query] = Math.min(ses[x.query] ?? 99, Number(x.session) || 1); });
+    const acc = {}; let tot = 0;
+    for (const x of rows) {
+      if (!keyQ.has(x.query) || (Number(x.session) || 1) !== ses[x.query]) continue;
+      const p = num(x.position_total); if (p == null || p > 12) continue;
+      const b = isOwn(x.brand) ? 'Prazdroj' : (x.brand || 'bez značky');
+      const a = acc[b] ??= [0, 0]; a[0]++; if (x.sponsored === '1' || x.sponsored === 'true') a[1]++; tot++;
+    }
+    if (tot) per.push([m[1], m[2] + ':' + m[3], acc, tot]);
+  }
+  const sum = {}; per.forEach(([, , acc, tot]) => Object.entries(acc).forEach(([b, [n]]) => { if (b !== 'Prazdroj') sum[b] = (sum[b] || 0) + n / tot; }));
+  const top = Object.entries(sum).filter(([b]) => b !== 'bez značky').sort((a, b) => b[1] - a[1]).slice(0, 8).map(([b]) => b);
+  for (const [d, tm, acc, tot] of per) {
+    const rest = Object.entries(acc).filter(([b]) => b !== 'Prazdroj' && !top.includes(b)).reduce((s, [, [n, a]]) => [s[0] + n, s[1] + a], [0, 0]);
+    for (const [b, [n, a]] of [['Prazdroj', acc.Prazdroj || [0, 0]], ...top.map(b => [b, acc[b] || [0, 0]]), ['Ostatní', rest]])
+      zl.push(['cs', d, tm, b, r3(n / tot), r3(a / tot), tot]);
+  }
+}
+
 // write parts: ≤ 18,000 chars each (fewer e-mails; 12k was proven fine, 55k hit quarantine); small tables as JSON lines, large ones gzip+base64 in "~NNNN" lines
 const lines = out.map(x => JSON.stringify(x));
 if (zl.length) {
