@@ -1,0 +1,46 @@
+{
+ "run": "2026-12-03 10:54 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 64024,
+ "incomplete_lists": [
+  "alko (446/449)",
+  "česká (1964/3711)",
+  "české (1958/3760)",
+  "český (1981/3531)",
+  "ochucené (1192/1196)",
+  "ovocná (964/968)",
+  "ovocné (1045/1049)",
+  "pro ženy (296/299)",
+  "vánoce (832/835)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "pivo",
+    1
+   ],
+   [
+    "světlé pivo",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ],
+   [
+    "černé pivo",
+    0
+   ]
+  ]
+ }
+}
