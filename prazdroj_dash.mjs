@@ -160,7 +160,7 @@ for (const [k, rs] of Object.entries(krRows)) {
 //   am (per brand): avg number of generic searches with #1 and #4 per run, Prazdroj brand searches where it had a slot (count),
 //                   average discount of the advertised products (%, no discount = 0), its most advertised product
 //   ap (per brand, gzip): every search × slot it held: product shown there most often, runs seen / runs measured, max discount
-const amB = {}, apK = {}, nKw = {};
+const amB = {}, apK = {}, nKw = {}, amR = {};   // amR = per run (for the page's time filter)
 for (const d of WF) for (const r of kwOn(d)) {
   nKw[r.keyword] = (nKw[r.keyword] || 0) + 1;
   for (const s of [1, 4]) {
@@ -168,6 +168,7 @@ for (const d of WF) for (const r of kwOn(d)) {
     const seg = segOf(r) === 'brand' ? 'b' : 'g', pid = r[`ad${s}_pid`], disc = discOfPromo(r[`ad${s}_promo`]);
     const x = amB[b] ??= { g1: 0, g4: 0, bq: new Set(), n: 0, disc: 0, prod: {} };
     if (seg === 'g') x[s === 1 ? 'g1' : 'g4']++; else if (!isOwn(b)) x.bq.add(r.keyword);
+    { const y0 = ((amR[d] ??= {})[b] ??= [0, 0, 0]); if (seg === 'g') y0[s === 1 ? 0 : 1]++; else if (!isOwn(b)) y0[2]++; }
     x.n++; x.disc += disc && disc !== 'y' ? Number(disc) : 0;   // average discount: slots without a discount count as 0
     const pr = x.prod[pid] ??= { n: 0, name: r[`ad${s}_name`] || '' }; pr.n++;
     const k = `${b}|${r.keyword}|${s}`, y = apK[k] ??= { b, kw: r.keyword, seg, s, n: 0, dmax: 0, dn: 0, prod: {} };
@@ -177,6 +178,9 @@ for (const d of WF) for (const r of kwOn(d)) {
 }
 const topProd = o => Object.values(o).sort((a, b) => b.n - a.n)[0] || { name: '' };
 const amTop = Object.entries(amB).sort((a, b) => b[1].n - a[1].n).filter(([b], i) => i < 30 || isOwn(b));
+// amr – per full run and brand: generic searches with #1, with #4, Prazdroj brand searches with a slot (page time filter)
+{ const amSetR = new Set(amTop.map(([b]) => b));
+  Object.entries(amR).forEach(([d, m]) => Object.entries(m).filter(([b]) => amSetR.has(b)).forEach(([b, y]) => zl.push(['amr', d.slice(0, 10), d.slice(11), b, ...y]))); }
 amTop.forEach(([b, x]) => out.push(['am', D, b, isOwn(b) ? 1 : 0, r1(x.g1 / N), r1(x.g4 / N), x.bq.size, x.n ? Math.round(x.disc / x.n) : null, topProd(x.prod).name.trim().slice(0, 60)]));
 const amSet = new Set(amTop.map(([b]) => b)), apNames = {}, apBy = {};
 Object.values(apK).filter(y => amSet.has(y.b)).sort((a, b) => b.n - a.n).forEach(y => {
@@ -441,6 +445,9 @@ else { code = 'algoritmus'; detail = 'bez měřitelné příčiny – pravděpod
       const id = runId(r); x.runs.add(id); if (r.in_stock === '0') x.oos.add(id);
       if (id >= x.lastId) { x.lastId = id; x.last = r.in_stock === '0' ? 0 : 1; } }
     Object.entries(st).filter(([, x]) => x.oos.size).forEach(([pid, x]) => out.push(['os', D, pid, x.last, x.oos.size, x.runs.size]));
+    // osr – per run: tracked SKUs out of stock (space-separated) and how many were measured (page time filter)
+    { const byRun = {}; for (const r of posV2) { const id = runId(r); const x = byRun[id] ??= { oos: new Set(), seen: new Set() }; x.seen.add(r.pid); if (r.in_stock === '0') x.oos.add(r.pid); }
+      Object.keys(byRun).sort().forEach((id) => zl.push(['osr', id.slice(0, 10), id.slice(11), [...byRun[id].oos].join(' '), byRun[id].seen.size])); }
     const oqBy = {};
     for (const r of kwEvery) if (V2.includes(runId(r))) (oqBy[r.keyword] ??= []).push(r);
     Object.entries(oqBy).forEach(([k, all]) => {   // top 24 once measured, top 20 before
