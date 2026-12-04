@@ -1,0 +1,44 @@
+{
+ "run": "2026-12-04 17:41 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63910,
+ "incomplete_lists": [
+  "česká (1978/3717)",
+  "české (1982/3767)",
+  "český (1990/3533)",
+  "nápoj (986/991)",
+  "ochucené (1194/1197)",
+  "ovocné (1048/1053)",
+  "speciál (568/573)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ],
+   [
+    "černé pivo",
+    0
+   ],
+   [
+    "frisco",
+    0
+   ]
+  ]
+ }
+}
