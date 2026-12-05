@@ -1,0 +1,42 @@
+{
+ "run": "2026-12-05 17:52 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63921,
+ "incomplete_lists": [
+  "česká (1976/3715)",
+  "české (1988/3766)",
+  "český (1993/3532)",
+  "nápoje (858/862)",
+  "ochucené (1194/1197)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "kombucha",
+    1
+   ],
+   [
+    "nealko",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ]
+  ]
+ }
+}
