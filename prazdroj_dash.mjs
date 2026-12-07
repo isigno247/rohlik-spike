@@ -516,10 +516,16 @@ else { code = 'algoritmus'; detail = 'bez měřitelné příčiny – pravděpod
     const m = st[runId(r)] ??= {}, key = String(r.pid) + '|' + r.keyword, o = num(r.org_pos), s = o != null && o <= 100 ? 's' : r.sponsored === '1' ? 'a' : 'x';
     if (!m[key] || s === 's') m[key] = s;
   }
+  const pb = {}; cfg.skuList.forEach(([sp, sb]) => { pb[String(sp)] = sb; });   // SKU -> brand, for cvb
   for (const d of runs) {
-    const meas = new Set(kwOn(d).map(r => r.keyword)), m = st[d] || {}, c = [0, 0], p = [0, 0];
-    for (const [key, ro] of pairs) { if (!meas.has(key.slice(key.indexOf('|') + 1))) continue; const s = m[key]; if (s === 'a') continue; const x = ro === 'c' ? c : p; x[1]++; if (s === 's') x[0]++; }
+    const meas = new Set(kwOn(d).map(r => r.keyword)), m = st[d] || {}, c = [0, 0], p = [0, 0], byB = {};
+    for (const [key, ro] of pairs) {
+      if (!meas.has(key.slice(key.indexOf('|') + 1))) continue; const s = m[key]; if (s === 'a') continue; const x = ro === 'c' ? c : p; x[1]++; if (s === 's') x[0]++;
+      const bb = byB[pb[key.slice(0, key.indexOf('|'))] || '?'] ??= [0, 0, 0, 0], o = ro === 'c' ? 0 : 2; bb[o + 1]++; if (s === 's') bb[o]++;
+    }
     zl.push(['cv', d.slice(0, 10), d.slice(11), c[0], c[1], p[0], p[1]]);
+    // cvb – the same per brand: [d, time, brand, backend shown, backend measurable, suggested shown, suggested measurable]
+    for (const [b, v] of Object.entries(byB)) zl.push(['cvb', d.slice(0, 10), d.slice(11), b, ...v]);
   }
 }
 
