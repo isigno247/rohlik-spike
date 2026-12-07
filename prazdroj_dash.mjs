@@ -44,7 +44,7 @@ const num = x => (x === '' || x == null ? null : Number(x));
 const r3 = x => x == null ? null : Math.round(x * 1000) / 1000;
 const avg = a => { const b = a.filter(x => x != null); return b.length ? b.reduce((s, v) => s + v, 0) / b.length : null; };
 const median = a => { const b = a.filter(x => x != null).sort((x, y) => x - y); return b.length ? b[Math.floor((b.length - 1) / 2)] : null; };
-const brandRx = /birell|kozel|pilsner|urquell|radegast|gambrinus|frisco|elektr|proud|primus|excelent|klasik|peroni/i;
+const brandRx = /birell|kozel|pilsner|urquell|radegast|gambrinus|frisco|elektr|proud|primus|excelent|klasik|peroni|plze/i;
 const segOf = r => brandRx.test(r.keyword) ? 'brand' : r.key === '1' ? 'key' : 'generic';
 const org = r => num(r.prazdroj_sos_org_top20);
 const has = x => x !== undefined && x !== null && x !== '';
@@ -526,6 +526,25 @@ else { code = 'algoritmus'; detail = 'bez měřitelné příčiny – pravděpod
     zl.push(['cv', d.slice(0, 10), d.slice(11), c[0], c[1], p[0], p[1]]);
     // cvb – the same per brand: [d, time, brand, backend shown, backend measurable, suggested shown, suggested measurable]
     for (const [b, v] of Object.entries(byB)) zl.push(['cvb', d.slice(0, 10), d.slice(11), b, ...v]);
+  }
+  // cg – backend SKU × keyword pairs gained or lost since the first week (organic top 100 in at least half of the measured runs
+  //      of the first 7 days vs the last 7 days): [date, pid, keyword, +1/-1, reason for a loss, last day seen organically]
+  {
+    const T = s => new Date(s.slice(0, 10) + 'T00:00:00Z').getTime(), DAY = 864e5;
+    const fw = runs.filter(d => T(d) - T(runs[0]) < 7 * DAY), lw = runs.filter(d => T(runs.at(-1)) - T(d) < 7 * DAY);
+    const measBy = {}; for (const d of runs) measBy[d] = new Set(kwOn(d).map(r => r.keyword));
+    const frac = (key, rs) => { const k = key.slice(key.indexOf('|') + 1); let n = 0, s = 0; for (const d of rs) { if (!measBy[d].has(k)) continue; const v = (st[d] || {})[key]; if (v === 'a') continue; n++; if (v === 's') s++; } return n ? s / n : null; };
+    const rawF = fs.existsSync('history/raw') ? fs.readdirSync('history/raw').filter(f => /_full\.csv\.gz$/.test(f)).sort().at(-1) : null;
+    const inList = new Set(); if (rawF) for (const x of parse(zlib.gunzipSync(fs.readFileSync('history/raw/' + rawF)).toString('utf8'))) inList.add(x.query + '|' + x.rohlik_id);
+    const lwS = new Set(lw), oosLast = new Set(posEvery.filter(r => r.mode === 'full' && lwS.has(runId(r)) && r.in_stock === '0').map(r => String(r.pid)));
+    if (runs.length && T(runs.at(-1)) - T(runs[0]) >= 14 * DAY) for (const [key, ro] of pairs) {
+      if (ro !== 'c') continue; const a = frac(key, fw), b = frac(key, lw); if (a === null || b === null) continue;
+      const lost = a >= 0.5 && b < 0.5, gained = a < 0.5 && b >= 0.5; if (!lost && !gained) continue;
+      const pid = key.slice(0, key.indexOf('|')), k = key.slice(key.indexOf('|') + 1); let why = '';
+      if (lost) why = oosLast.has(pid) ? 'oos' : lw.some(d => (st[d] || {})[key] === 'a') ? 'ad' : inList.has(k + '|' + pid) ? 'deep' : rawF ? 'none' : '';
+      let last = ''; for (const d of runs) if ((st[d] || {})[key] === 's') last = d.slice(0, 10);
+      zl.push(['cg', runs.at(-1).slice(0, 10), pid, k, lost ? -1 : 1, why, last]);
+    }
   }
 }
 
