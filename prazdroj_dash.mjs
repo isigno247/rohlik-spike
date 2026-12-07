@@ -527,6 +527,22 @@ else { code = 'algoritmus'; detail = 'bez měřitelné příčiny – pravděpod
     // cvb – the same per brand: [d, time, brand, backend shown, backend measurable, suggested shown, suggested measurable]
     for (const [b, v] of Object.entries(byB)) zl.push(['cvb', d.slice(0, 10), d.slice(11), b, ...v]);
   }
+  // cvs – the same coverage per SKU for every full run (fixed keyword set), plus how many of its keywords show in the first 12
+  //       results: cvsr = the runs; cvs = [date, pid, 'curShown.curN.planShown.planN.first12' per run joined by ',']
+  {
+    const fs12 = {};
+    for (const r of posEvery) { if (r.mode !== 'full') continue; const key = String(r.pid) + '|' + r.keyword; if (!role[key]) continue; const o = num(r.org_pos); if (o != null && o <= 12) (fs12[runId(r)] ??= new Set()).add(key); }
+    const per = {};
+    runs.forEach((d, i) => {
+      const meas = new Set(kwOn(d).map(r => r.keyword)), m = st[d] || {}, f = fs12[d] || new Set(), acc = {};
+      for (const [key, ro] of pairs) {
+        const k = key.slice(key.indexOf('|') + 1); if (!meas.has(k)) continue; const s = m[key]; if (s === 'a') continue;
+        const pid = key.slice(0, key.indexOf('|')), a = acc[pid] ??= [0, 0, 0, 0, 0], o = ro === 'c' ? 0 : 2; a[o + 1]++; if (s === 's') a[o]++; if (f.has(key)) a[4]++;
+      }
+      for (const [pid, a] of Object.entries(acc)) (per[pid] ??= Array(runs.length).fill(''))[i] = a.join('.');
+    });
+    if (runs.length) { zl.push(['cvsr', runs.at(-1).slice(0, 10), runs.join('|')]); for (const [pid, s] of Object.entries(per)) zl.push(['cvs', runs.at(-1).slice(0, 10), pid, s.join(',')]); }
+  }
   // cg – backend SKU × keyword pairs gained or lost since the first week (organic top 100 in at least half of the measured runs
   //      of the first 7 days vs the last 7 days): [date, pid, keyword, +1/-1, reason for a loss, last day seen organically]
   {
