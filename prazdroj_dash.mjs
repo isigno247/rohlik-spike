@@ -504,6 +504,25 @@ else { code = 'algoritmus'; detail = 'bez měřitelné příčiny – pravděpod
   }
 }
 
+// cv – keyword coverage per full run on the fixed keyword set (keywords measured since the first run): tracked SKUs on their
+//      assigned keywords, shown organically in the top 100; pairs where the SKU sat in Prazdroj's own ad that run, or whose
+//      keyword was not measured that run, are left out. [d, time, backend shown, backend measurable, suggested shown, suggested measurable]
+{
+  const role = {};
+  cfg.keywords.forEach(([k, , c, p]) => { if (!BASE.has(k)) return; c.forEach(i => { role[String(cfg.skuList[i][0]) + '|' + k] = 'c'; }); p.forEach(i => { role[String(cfg.skuList[i][0]) + '|' + k] = 'p'; }); });
+  const pairs = Object.entries(role), st = {};
+  for (const r of posEvery) {
+    if (r.mode !== 'full') continue; const ro = role[String(r.pid) + '|' + r.keyword]; if (!ro) continue;
+    const m = st[runId(r)] ??= {}, key = String(r.pid) + '|' + r.keyword, o = num(r.org_pos), s = o != null && o <= 100 ? 's' : r.sponsored === '1' ? 'a' : 'x';
+    if (!m[key] || s === 's') m[key] = s;
+  }
+  for (const d of runs) {
+    const meas = new Set(kwOn(d).map(r => r.keyword)), m = st[d] || {}, c = [0, 0], p = [0, 0];
+    for (const [key, ro] of pairs) { if (!meas.has(key.slice(key.indexOf('|') + 1))) continue; const s = m[key]; if (s === 'a') continue; const x = ro === 'c' ? c : p; x[1]++; if (s === 's') x[0]++; }
+    zl.push(['cv', d.slice(0, 10), d.slice(11), c[0], c[1], p[0], p[1]]);
+  }
+}
+
 // write parts: ≤ 18,000 chars each (fewer e-mails; 12k was proven fine, 55k hit quarantine); small tables as JSON lines, large ones gzip+base64 in "~NNNN" lines
 const lines = out.map(x => JSON.stringify(x));
 if (zl.length) {
