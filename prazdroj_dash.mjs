@@ -523,6 +523,25 @@ else { code = 'algoritmus'; detail = 'bez měřitelné příčiny – pravděpod
   }
 }
 
+// bp – own brands per query over every full run: best organic position ('' = not in the list), 'R' appended when the brand
+//      held sponsored #1 or #4 in that run; bpr = the runs. For the page's brand × query view.
+{
+  const ownB = new Set(cfg.ownBrands);
+  zl.push(['bpr', D, WF.join('|')]);
+  const acc = {};
+  WF.forEach((id, i) => {
+    for (const r of kwOn(id)) {
+      const list = r.brand_best ? r.brand_best.split('|').filter(Boolean).map(x => { const j = x.lastIndexOf(':'); return [x.slice(0, j), x.slice(j + 1)]; })
+        : Object.entries(posRunBy[id]?.[r.keyword] || {});
+      const m = {};
+      list.forEach(([b, p]) => { if (ownB.has(b)) m[b] = String(p); });
+      for (const s of ['1', '4']) { const b = r['ad' + s + '_brand']; if (b && ownB.has(b) && !String(m[b] || '').endsWith('R')) m[b] = (m[b] || '') + 'R'; }
+      for (const [b, v] of Object.entries(m)) ((acc[r.keyword] ??= {})[b] ??= [])[i] = v;
+    }
+  });
+  for (const [k, m] of Object.entries(acc)) for (const [b, s] of Object.entries(m)) zl.push(['bp', D, k, b, Array.from({ length: WF.length }, (_, i) => s[i] ?? '').join(',').replace(/,+$/, '')]);
+}
+
 // write parts: ≤ 18,000 chars each (fewer e-mails; 12k was proven fine, 55k hit quarantine); small tables as JSON lines, large ones gzip+base64 in "~NNNN" lines
 const lines = out.map(x => JSON.stringify(x));
 if (zl.length) {
