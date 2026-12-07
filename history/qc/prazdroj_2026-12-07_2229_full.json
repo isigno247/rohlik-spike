@@ -1,0 +1,44 @@
+{
+ "run": "2026-12-07 22:29 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63656,
+ "incomplete_lists": [
+  "5 l (416/419)",
+  "česká (1945/3704)",
+  "české (1966/3755)",
+  "český (1973/3521)",
+  "ochucené (1191/1196)",
+  "ovocná (964/967)",
+  "ovocné (1045/1049)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    3
+   ],
+   [
+    "světlé pivo",
+    3
+   ],
+   [
+    "nealko",
+    1
+   ],
+   [
+    "nealko pivo",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ]
+  ]
+ }
+}
