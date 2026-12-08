@@ -1,0 +1,44 @@
+{
+ "run": "2026-12-08 21:05 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63767,
+ "incomplete_lists": [
+  "česká (1972/3705)",
+  "české (1954/3756)",
+  "český (1978/3523)",
+  "ochucené (1191/1195)",
+  "ovocná (961/966)",
+  "ovocné (1047/1050)",
+  "speciál (570/573)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "pivo v plechovce",
+    3
+   ],
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "kombucha",
+    1
+   ],
+   [
+    "nealko",
+    1
+   ]
+  ]
+ }
+}
