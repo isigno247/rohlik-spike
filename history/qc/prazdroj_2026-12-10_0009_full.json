@@ -1,0 +1,50 @@
+{
+ "run": "2026-12-10 00:09 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 657,
+ "raw_rows": 63684,
+ "incomplete_lists": [
+  "5 l (414/418)",
+  "česká (1966/3705)",
+  "české (1952/3755)",
+  "český (1978/3523)",
+  "grilování (626/629)",
+  "ochucené (1191/1195)",
+  "party (546/549)",
+  "piva (400/424)",
+  "speciál (567/572)",
+  "zelený (753/757)"
+ ],
+ "failed": [],
+ "retried": [
+  "piva nealko",
+  "piva plech"
+ ],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "nealko",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "plzeň",
+    1
+   ],
+   [
+    "birell",
+    0
+   ]
+  ]
+ }
+}
