@@ -1,0 +1,36 @@
+{
+ "run": "2026-12-12 08:02 key",
+ "warehouse": 8791,
+ "queries": 21,
+ "searches": 42,
+ "raw_rows": 4473,
+ "incomplete_lists": [],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "kombucha",
+    2
+   ],
+   [
+    "birell",
+    1
+   ],
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "ipa",
+    1
+   ],
+   [
+    "ležák",
+    1
+   ]
+  ]
+ }
+}
