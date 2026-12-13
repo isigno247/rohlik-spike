@@ -1,0 +1,45 @@
+{
+ "run": "2026-12-13 00:45 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63233,
+ "incomplete_lists": [
+  "0,5 l (212/215)",
+  "5 l (410/413)",
+  "česká (1950/3689)",
+  "české (1957/3738)",
+  "český (1968/3508)",
+  "grilování (625/628)",
+  "ochucené (1185/1192)",
+  "přírodní (676/679)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "pivo",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ],
+   [
+    "plzeň",
+    1
+   ]
+  ]
+ }
+}
