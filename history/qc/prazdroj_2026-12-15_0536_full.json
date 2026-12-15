@@ -1,0 +1,48 @@
+{
+ "run": "2026-12-15 05:36 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63139,
+ "incomplete_lists": [
+  "can (757/760)",
+  "česká (1967/3683)",
+  "české (1978/3730)",
+  "český (1987/3503)",
+  "drink (868/872)",
+  "nápoj (965/968)",
+  "ochucené (1184/1191)",
+  "ovocná (956/960)",
+  "ovocné (1034/1042)",
+  "ovocný (957/961)",
+  "přírodní (671/675)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "kombucha",
+    1
+   ],
+   [
+    "pivo plech",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ]
+  ]
+ }
+}
