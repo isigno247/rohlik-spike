@@ -1,0 +1,41 @@
+{
+ "run": "2026-12-16 19:41 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63081,
+ "incomplete_lists": [
+  "česká (1982/3682)",
+  "české (1965/3728)",
+  "český (1977/3501)",
+  "speciál (567/570)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "pilsner urquell",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ]
+  ]
+ }
+}
