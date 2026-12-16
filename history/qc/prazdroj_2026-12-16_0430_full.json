@@ -1,0 +1,40 @@
+{
+ "run": "2026-12-16 04:30 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63243,
+ "incomplete_lists": [
+  "česká (1991/3683)",
+  "české (1993/3729)",
+  "český (1996/3503)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "birell",
+    1
+   ],
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "kombucha",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ]
+  ]
+ }
+}
