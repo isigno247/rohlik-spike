@@ -1,0 +1,45 @@
+{
+ "run": "2026-12-17 15:55 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 63011,
+ "incomplete_lists": [
+  "česká (1978/3682)",
+  "české (1973/3728)",
+  "český (1985/3502)",
+  "ochucené (1186/1192)",
+  "ovocná (951/954)",
+  "ovocné (1032/1035)",
+  "speciál (566/569)",
+  "zelený (750/753)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "pivo plech",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ],
+   [
+    "černé pivo",
+    0
+   ]
+  ]
+ }
+}
