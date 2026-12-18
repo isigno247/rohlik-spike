@@ -271738,3 +271738,407 @@ date,time,mode,keyword,pid,brand,org_pos,pos_incl_ads,sponsored,promo,kw_status,
 2026-12-18,15:45,full,zero alcohol,1482159,Velkopopovický Kozel,17,19,0,longtermAction -10%,not linked,pre,1/1,1,0,0/1,16
 2026-12-18,15:45,full,zero alcohol,1479161,Birell,23,25,0,longtermAction -12%,not linked,pre,1/1,0,0,0/1,
 2026-12-18,15:45,full,zlatý,1442532,Pilsner Urquell,84,85,0,,current,pre,1/1,1,0,0/1,84
+2026-12-18,19:49,key,birell,1479160,Birell,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,birell,1442540,Birell,2,2,0,sale -15%,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,birell,762961,Birell,3,3,0,,current,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,birell,1294219,Birell,4,4,0,longtermAction -6%,current,pre,2/2,1,0,0/2,4
+2026-12-18,19:49,key,birell,734663,Birell,5,5,0,,current,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,birell,1461276,Birell,6,6,0,sale -15%,current,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,birell,1311213,Birell,7,7,0,,not linked,pre,2/2,1,0,0/2,7
+2026-12-18,19:49,key,birell,1479158,Birell,8,8,0,,current,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,birell,732997,Birell,9,9,0,,current,pre,2/2,1,0,0/2,9
+2026-12-18,19:49,key,birell,1442539,Birell,10,10,0,sale -15%,current,pre,2/2,1,0,0/2,10
+2026-12-18,19:49,key,birell,1461277,Birell,12,12,0,sale -15%,current,pre,2/2,1,0,0/2,12
+2026-12-18,19:49,key,birell,1438192,Birell,12,12,0,,current,pre,2/2,1,0,0/2,12
+2026-12-18,19:49,key,birell,1457711,Birell,14,14,0,,current,pre,2/2,1,0,0/2,14
+2026-12-18,19:49,key,birell,1420722,Birell,15,15,0,,current,pre,2/2,1,0,0/2,15
+2026-12-18,19:49,key,birell,1469181,Birell,16,16,0,,current,pre,2/2,1,0,0/2,16
+2026-12-18,19:49,key,birell,1479150,Birell,17,17,0,longtermAction -9%,current,pre,2/2,1,0,0/2,17
+2026-12-18,19:49,key,birell,1469182,Birell,18,18,0,longtermAction -18%,current,pre,2/2,1,0,0/2,18
+2026-12-18,19:49,key,birell,1479161,Birell,19,19,0,longtermAction -12%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,birell,1479159,Birell,20,20,0,longtermAction -12%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,cider,1479148,Frisco,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,cider,1479153,Frisco,2,2,0,,not linked,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,cider,1479156,Frisco,3,3,0,,not linked,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,cider,1479157,Frisco,5,5,0,,current,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,cider,1479149,Frisco,8,8,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,cider,1457705,Frisco,18,18,0,longtermAction -14%,current,pre,2/2,1,0,0/2,18
+2026-12-18,19:49,key,cider,1455271,Frisco,20,20,0,,current,pre,2/2,1,0,0/2,20
+2026-12-18,19:49,key,cider,1436518,Frisco,21,21,0,,planned,pre,2/2,1,0,0/2,21
+2026-12-18,19:49,key,cider,1323671,Frisco,22,22,0,longtermAction -17%,planned,pre,2/2,1,0,0/2,22
+2026-12-18,19:49,key,cider,1455273,Frisco,23,23,0,longtermAction -13%,planned,pre,2/2,1,0,0/2,23
+2026-12-18,19:49,key,cider,1479155,Frisco,43,43,0,longtermAction -13%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,černé pivo,1293415,Velkopopovický Kozel,1,1,0,,not linked,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,černé pivo,1482158,Velkopopovický Kozel,35,35,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,35
+2026-12-18,19:49,key,černé pivo,1293081,Velkopopovický Kozel,39,39,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,39
+2026-12-18,19:49,key,černé pivo,1303859,Velkopopovický Kozel,40,40,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,40
+2026-12-18,19:49,key,černé pivo,1471176,Elektrárna,44,44,0,longtermAction -16%,not linked,pre,1/2,0,0,0/2,
+2026-12-18,19:49,key,černé pivo,1471175,Elektrárna,47,47,0,,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,frisco,1479148,Frisco,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,frisco,1457705,Frisco,2,2,0,longtermAction -14%,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,frisco,1479153,Frisco,3,3,0,,current,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,frisco,1479156,Frisco,4,4,0,,current,pre,2/2,1,0,0/2,4
+2026-12-18,19:49,key,frisco,1323671,Frisco,5,5,0,longtermAction -17%,not linked,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,frisco,1436518,Frisco,6,6,0,,current,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,frisco,1479157,Frisco,7,7,0,,current,pre,2/2,1,0,0/2,7
+2026-12-18,19:49,key,frisco,1455271,Frisco,8,8,0,,not linked,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,frisco,1455273,Frisco,9,9,0,longtermAction -13%,current,pre,2/2,1,0,0/2,9
+2026-12-18,19:49,key,frisco,1479149,Frisco,10,10,0,longtermAction -13%,current,pre,2/2,1,0,0/2,10
+2026-12-18,19:49,key,frisco,1479155,Frisco,11,11,0,longtermAction -13%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,gambrinus,1320949,Gambrinus,1,1,0,longtermAction -7%,not linked,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,gambrinus,733491,Gambrinus,2,2,0,,not linked,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,gambrinus,1293421,Gambrinus,3,3,0,,not linked,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,gambrinus,1457714,Gambrinus,4,4,0,,current,pre,2/2,1,0,0/2,4
+2026-12-18,19:49,key,gambrinus,1311209,Gambrinus,5,5,0,longtermAction -12%,not linked,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,ipa,1462439,Elektrárna,6,6,0,,current,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,ipa,1461276,Birell,7,7,0,sale -15%,current,pre,2/2,1,0,0/2,7
+2026-12-18,19:49,key,ipa,1462434,Elektrárna,10,10,0,,current,pre,2/2,1,0,0/2,10
+2026-12-18,19:49,key,ipa,1473383,Elektrárna,22,22,0,longtermAction -26%,current,pre,2/2,1,0,0/2,22
+2026-12-18,19:49,key,ipa,1462437,Elektrárna,43,43,0,,planned,pre,2/2,1,0,0/2,43
+2026-12-18,19:49,key,kombucha,1483039,Elektrárna,6,6,0,longtermAction -25%,current,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,kombucha,1483038,Elektrárna,8,8,0,longtermAction -25%,current,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,kombucha,1483040,Elektrárna,11,11,0,longtermAction -25%,current,pre,2/2,1,0,0/2,11
+2026-12-18,19:49,key,kozel,1455270,Velkopopovický Kozel,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,kozel,1293415,Velkopopovický Kozel,2,2,0,,not linked,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,kozel,1320945,Velkopopovický Kozel,3,3,0,,not linked,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,kozel,1479152,Velkopopovický Kozel,4,4,0,,current,pre,2/2,1,0,0/2,4
+2026-12-18,19:49,key,kozel,1479151,Velkopopovický Kozel,4,4,0,longtermAction -8%,current,pre,2/2,1,0,0/2,4
+2026-12-18,19:49,key,kozel,1479154,Velkopopovický Kozel,6,6,0,longtermAction -11%,current,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,kozel,1464713,Velkopopovický Kozel,7,7,0,,current,pre,2/2,1,0,0/2,7
+2026-12-18,19:49,key,kozel,1482160,Velkopopovický Kozel,8,8,0,,current,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,kozel,1482158,Velkopopovický Kozel,9,9,0,longtermAction -10%,current,pre,2/2,1,0,0/2,9
+2026-12-18,19:49,key,kozel,1482159,Velkopopovický Kozel,10,10,0,longtermAction -10%,current,pre,2/2,1,0,0/2,10
+2026-12-18,19:49,key,kozel,735393,Velkopopovický Kozel,11,11,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,11
+2026-12-18,19:49,key,kozel,1293081,Velkopopovický Kozel,12,12,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,12
+2026-12-18,19:49,key,kozel,735381,Velkopopovický Kozel,13,13,0,longtermAction -11%,current,pre,2/2,1,0,0/2,13
+2026-12-18,19:49,key,kozel,1303859,Velkopopovický Kozel,14,14,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,14
+2026-12-18,19:49,key,ležák,734585,Pilsner Urquell,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,ležák,1455268,Pilsner Urquell,2,2,0,longtermAction -13%,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,ležák,1320947,Pilsner Urquell,3,3,0,longtermAction -9%,current,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,ležák,1457714,Gambrinus,5,5,0,,current,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,ležák,1377729,Pilsner Urquell,16,16,0,longtermAction -10%,current,pre,2/2,1,0,0/2,16
+2026-12-18,19:49,key,ležák,1455270,Velkopopovický Kozel,25,25,0,,current,pre,2/2,1,0,0/2,25
+2026-12-18,19:49,key,ležák,1320999,Radegast,28,28,0,,planned,pre,2/2,1,0,0/2,28
+2026-12-18,19:49,key,ležák,1457708,Proud,32,32,0,longtermAction -6%,current,pre,2/2,1,0,0/2,32
+2026-12-18,19:49,key,ležák,1479152,Velkopopovický Kozel,34,34,0,,current,pre,2/2,1,0,0/2,34
+2026-12-18,19:49,key,ležák,1457704,Radegast,41,41,0,,current,pre,2/2,1,0,0/2,41
+2026-12-18,19:49,key,ležák,1479151,Velkopopovický Kozel,43,43,0,longtermAction -8%,current,pre,2/2,1,0,0/2,43
+2026-12-18,19:49,key,ležák,1464715,Radegast,44,44,0,longtermAction -15%,current,pre,2/2,1,0,0/2,44
+2026-12-18,19:49,key,ležák,1455267,Radegast,59,59,0,,current,pre,2/2,1,0,0/2,59
+2026-12-18,19:49,key,ležák,1457706,Proud,64,64,0,longtermAction -23%,not linked,pre,2/2,1,0,0/2,64
+2026-12-18,19:49,key,ležák,1457709,Radegast,71,71,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,71
+2026-12-18,19:49,key,ležák,1320951,Excelent,76,76,0,longtermAction -11%,not linked,pre,2/2,1,0,0/2,76
+2026-12-18,19:49,key,ležák,1311209,Gambrinus,80,80,0,longtermAction -12%,planned,pre,2/2,1,0,0/2,80
+2026-12-18,19:49,key,ležák,1421860,Peroni,87,87,0,longtermAction -14%,current,pre,2/2,1,0,0/2,87
+2026-12-18,19:49,key,ležák,1479154,Velkopopovický Kozel,96,96,0,longtermAction -11%,current,pre,2/2,1,0,0/2,96
+2026-12-18,19:49,key,ležák,1462435,Elektrárna,117,117,0,,current,pre,2/2,1,0,0/2,117
+2026-12-18,19:49,key,ležák,1442533,Radegast,125,125,0,,current,pre,2/2,1,0,0/2,125
+2026-12-18,19:49,key,ležák,1442532,Pilsner Urquell,129,129,0,,current,pre,2/2,1,0,0/2,129
+2026-12-18,19:49,key,ležák,735393,Velkopopovický Kozel,134,134,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,134
+2026-12-18,19:49,key,ležák,1303859,Velkopopovický Kozel,136,136,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,136
+2026-12-18,19:49,key,ležák,1471176,Elektrárna,137,137,0,longtermAction -16%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,ležák,1471175,Elektrárna,139,139,0,,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,nealko,762961,Birell,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,nealko,734663,Birell,6,6,0,,planned,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,nealko,1479160,Birell,15,15,0,,planned,pre,2/2,1,0,0/2,15
+2026-12-18,19:49,key,nealko,1464713,Velkopopovický Kozel,27,27,0,,current,pre,2/2,1,0,0/2,27
+2026-12-18,19:49,key,nealko,1294219,Birell,26,26,0,longtermAction -6%,planned,pre,2/2,1,0,0/2,26
+2026-12-18,19:49,key,nealko,1462434,Elektrárna,30,30,0,,planned,pre,2/2,1,0,0/2,30
+2026-12-18,19:49,key,nealko,1311213,Birell,32,32,0,,planned,pre,2/2,1,0,0/2,32
+2026-12-18,19:49,key,nealko,1479158,Birell,35,35,0,,planned,pre,2/2,1,0,0/2,35
+2026-12-18,19:49,key,nealko,1442539,Birell,42,42,0,sale -15%,current,pre,2/2,1,0,0/2,42
+2026-12-18,19:49,key,nealko,1473383,Elektrárna,44,44,0,longtermAction -26%,planned,pre,2/2,1,0,0/2,44
+2026-12-18,19:49,key,nealko,732997,Birell,44,44,0,,planned,pre,2/2,1,0,0/2,44
+2026-12-18,19:49,key,nealko,1482160,Velkopopovický Kozel,56,56,0,,planned,pre,2/2,1,0,0/2,56
+2026-12-18,19:49,key,nealko,1457711,Birell,74,74,0,,planned,pre,2/2,1,0,0/2,74
+2026-12-18,19:49,key,nealko,1442540,Birell,77,77,0,sale -15%,current,pre,2/2,1,0,0/2,77
+2026-12-18,19:49,key,nealko,1438192,Birell,78,78,0,,planned,pre,2/2,1,0,0/2,78
+2026-12-18,19:49,key,nealko,1482158,Velkopopovický Kozel,82,82,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,82
+2026-12-18,19:49,key,nealko,1420722,Birell,82,82,0,,planned,pre,2/2,1,0,0/2,82
+2026-12-18,19:49,key,nealko,1469181,Birell,96,96,0,,current,pre,2/2,1,0,0/2,96
+2026-12-18,19:49,key,nealko,1479150,Birell,97,97,0,longtermAction -9%,planned,pre,2/2,1,0,0/2,97
+2026-12-18,19:49,key,nealko,1469182,Birell,98,98,0,longtermAction -18%,current,pre,2/2,1,0,0/2,98
+2026-12-18,19:49,key,nealko,1482159,Velkopopovický Kozel,99,99,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,99
+2026-12-18,19:49,key,nealko,1461276,Birell,110,110,0,sale -15%,current,pre,2/2,1,0,0/2,110
+2026-12-18,19:49,key,nealko,1461277,Birell,116,116,0,sale -15%,current,pre,2/2,1,0,0/2,116
+2026-12-18,19:49,key,nealko pivo,762961,Birell,3,3,0,,current,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,nealko pivo,1479160,Birell,5,5,0,,current,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,nealko pivo,1464713,Velkopopovický Kozel,10,10,0,,planned,pre,2/2,1,0,0/2,10
+2026-12-18,19:49,key,nealko pivo,1442540,Birell,13,13,0,sale -15%,planned,pre,2/2,1,0,0/2,13
+2026-12-18,19:49,key,nealko pivo,734663,Birell,15,15,0,,current,pre,2/2,1,0,0/2,15
+2026-12-18,19:49,key,nealko pivo,1462434,Elektrárna,16,16,0,,planned,pre,2/2,1,0,0/2,16
+2026-12-18,19:49,key,nealko pivo,1294219,Birell,20,20,0,longtermAction -6%,current,pre,2/2,1,0,0/2,20
+2026-12-18,19:49,key,nealko pivo,1311213,Birell,23,23,0,,current,pre,2/2,1,0,0/2,23
+2026-12-18,19:49,key,nealko pivo,1473383,Elektrárna,27,27,0,longtermAction -26%,planned,pre,2/2,1,0,0/2,27
+2026-12-18,19:49,key,nealko pivo,1461276,Birell,28,28,0,sale -15%,current,pre,2/2,1,0,0/2,28
+2026-12-18,19:49,key,nealko pivo,1479158,Birell,29,29,0,,current,pre,2/2,1,0,0/2,29
+2026-12-18,19:49,key,nealko pivo,732997,Birell,33,33,0,,current,pre,2/2,1,0,0/2,33
+2026-12-18,19:49,key,nealko pivo,1442539,Birell,39,39,0,sale -15%,current,pre,2/2,1,0,0/2,39
+2026-12-18,19:49,key,nealko pivo,1461277,Birell,55,55,0,sale -15%,planned,pre,2/2,1,0,0/2,55
+2026-12-18,19:49,key,nealko pivo,1482160,Velkopopovický Kozel,56,56,0,,planned,pre,2/2,1,0,0/2,56
+2026-12-18,19:49,key,nealko pivo,1457711,Birell,60,60,0,,planned,pre,2/2,1,0,0/2,60
+2026-12-18,19:49,key,nealko pivo,1438192,Birell,64,64,0,,planned,pre,2/2,1,0,0/2,64
+2026-12-18,19:49,key,nealko pivo,1482158,Velkopopovický Kozel,81,81,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,81
+2026-12-18,19:49,key,nealko pivo,1479150,Birell,83,83,0,longtermAction -9%,planned,pre,2/2,1,0,0/2,83
+2026-12-18,19:49,key,nealko pivo,1469181,Birell,86,86,0,,planned,pre,2/2,1,0,0/2,86
+2026-12-18,19:49,key,nealko pivo,1420722,Birell,87,87,0,,planned,pre,2/2,1,0,0/2,87
+2026-12-18,19:49,key,nealko pivo,1469182,Birell,88,88,0,longtermAction -18%,planned,pre,2/2,1,0,0/2,88
+2026-12-18,19:49,key,nealko pivo,1482159,Velkopopovický Kozel,92,92,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,92
+2026-12-18,19:49,key,nealko pivo,1479152,Velkopopovický Kozel,100,100,0,,not linked,pre,2/2,1,0,0/2,100
+2026-12-18,19:49,key,nealko pivo,1479161,Birell,107,107,0,longtermAction -12%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,nealko pivo,1479159,Birell,108,108,0,longtermAction -12%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,nealkoholické pivo,1479160,Birell,2,2,0,,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,nealkoholické pivo,762961,Birell,3,3,0,,not linked,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,nealkoholické pivo,1442540,Birell,8,8,0,sale -15%,current,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,nealkoholické pivo,1464713,Velkopopovický Kozel,9,9,0,,current,pre,2/2,1,0,0/2,9
+2026-12-18,19:49,key,nealkoholické pivo,1462434,Elektrárna,11,11,0,,current,pre,2/2,1,0,0/2,11
+2026-12-18,19:49,key,nealkoholické pivo,734663,Birell,17,17,0,,not linked,pre,2/2,1,0,0/2,17
+2026-12-18,19:49,key,nealkoholické pivo,1442539,Birell,21,21,0,sale -15%,current,pre,2/2,1,0,0/2,21
+2026-12-18,19:49,key,nealkoholické pivo,1473383,Elektrárna,23,23,0,longtermAction -26%,current,pre,2/2,1,0,0/2,23
+2026-12-18,19:49,key,nealkoholické pivo,1461276,Birell,24,24,0,sale -15%,current,pre,2/2,1,0,0/2,24
+2026-12-18,19:49,key,nealkoholické pivo,1479158,Birell,26,26,0,,current,pre,2/2,1,0,0/2,26
+2026-12-18,19:49,key,nealkoholické pivo,1294219,Birell,34,34,0,longtermAction -6%,not linked,pre,2/2,1,0,0/2,34
+2026-12-18,19:49,key,nealkoholické pivo,1311213,Birell,41,41,0,,not linked,pre,2/2,1,0,0/2,41
+2026-12-18,19:49,key,nealkoholické pivo,1482160,Velkopopovický Kozel,45,45,0,,current,pre,2/2,1,0,0/2,45
+2026-12-18,19:49,key,nealkoholické pivo,732997,Birell,60,60,0,,not linked,pre,2/2,1,0,0/2,60
+2026-12-18,19:49,key,nealkoholické pivo,1461277,Birell,69,69,0,sale -15%,planned,pre,2/2,1,0,0/2,69
+2026-12-18,19:49,key,nealkoholické pivo,1482158,Velkopopovický Kozel,70,70,0,longtermAction -10%,current,pre,2/2,1,0,0/2,70
+2026-12-18,19:49,key,nealkoholické pivo,1479150,Birell,72,72,0,longtermAction -9%,current,pre,2/2,1,0,0/2,72
+2026-12-18,19:49,key,nealkoholické pivo,1457711,Birell,74,74,0,,not linked,pre,2/2,1,0,0/2,74
+2026-12-18,19:49,key,nealkoholické pivo,1438192,Birell,75,75,0,,not linked,pre,2/2,1,0,0/2,75
+2026-12-18,19:49,key,nealkoholické pivo,1482159,Velkopopovický Kozel,85,85,0,longtermAction -10%,current,pre,2/2,1,0,0/2,85
+2026-12-18,19:49,key,nealkoholické pivo,1469181,Birell,87,87,0,,not linked,pre,2/2,1,0,0/2,87
+2026-12-18,19:49,key,nealkoholické pivo,1420722,Birell,89,89,0,,not linked,pre,2/2,1,0,0/2,89
+2026-12-18,19:49,key,nealkoholické pivo,1469182,Birell,90,90,0,longtermAction -18%,not linked,pre,2/2,1,0,0/2,90
+2026-12-18,19:49,key,nealkoholické pivo,1479161,Birell,103,103,0,longtermAction -12%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,nealkoholické pivo,1479159,Birell,104,104,0,longtermAction -12%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,ochucené pivo,1479160,Birell,3,3,0,,planned,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,ochucené pivo,1294219,Birell,8,8,0,longtermAction -6%,planned,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,ochucené pivo,732997,Birell,10,10,0,,current,pre,2/2,1,0,0/2,10
+2026-12-18,19:49,key,ochucené pivo,1311213,Birell,13,13,0,,planned,pre,2/2,1,0,0/2,13
+2026-12-18,19:49,key,ochucené pivo,1479158,Birell,15,15,0,,planned,pre,2/2,1,0,0/2,15
+2026-12-18,19:49,key,ochucené pivo,1482160,Velkopopovický Kozel,24,24,0,,planned,pre,2/2,1,0,0/2,24
+2026-12-18,19:49,key,ochucené pivo,1482158,Velkopopovický Kozel,26,26,0,longtermAction -10%,current,pre,2/2,1,0,0/2,26
+2026-12-18,19:49,key,ochucené pivo,1457711,Birell,28,28,0,,planned,pre,2/2,1,0,0/2,28
+2026-12-18,19:49,key,ochucené pivo,1438192,Birell,29,29,0,,planned,pre,2/2,1,0,0/2,29
+2026-12-18,19:49,key,ochucené pivo,1479150,Birell,32,32,0,longtermAction -9%,planned,pre,2/2,1,0,0/2,32
+2026-12-18,19:49,key,ochucené pivo,1469181,Birell,33,33,0,,planned,pre,2/2,1,0,0/2,33
+2026-12-18,19:49,key,ochucené pivo,1420722,Birell,34,34,0,,planned,pre,2/2,1,0,0/2,34
+2026-12-18,19:49,key,ochucené pivo,1469182,Birell,35,35,0,longtermAction -18%,planned,pre,2/2,1,0,0/2,35
+2026-12-18,19:49,key,ochucené pivo,1482159,Velkopopovický Kozel,36,36,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,36
+2026-12-18,19:49,key,ochucené pivo,1457708,Proud,37,37,0,longtermAction -6%,current,pre,2/2,1,0,0/2,37
+2026-12-18,19:49,key,ochucené pivo,1457706,Proud,38,38,0,longtermAction -23%,current,pre,2/2,1,0,0/2,38
+2026-12-18,19:49,key,ochucené pivo,1473384,Elektrárna,39,39,0,longtermAction -21%,current,pre,2/2,1,0,0/2,39
+2026-12-18,19:49,key,ochucené pivo,1462437,Elektrárna,42,42,0,,current,pre,2/2,1,0,0/2,42
+2026-12-18,19:49,key,ochucené pivo,1323671,Frisco,44,44,0,longtermAction -17%,current,pre,2/2,1,0,0/2,44
+2026-12-18,19:49,key,ochucené pivo,1480131,Proud,49,49,0,,current,pre,2/2,1,0,0/2,49
+2026-12-18,19:49,key,ochucené pivo,1455271,Frisco,51,51,0,,current,pre,2/2,1,0,0/2,51
+2026-12-18,19:49,key,ochucené pivo,1436518,Frisco,53,53,0,,current,pre,2/2,1,0,0/2,53
+2026-12-18,19:49,key,ochucené pivo,1457705,Frisco,55,55,0,longtermAction -14%,current,pre,2/2,1,0,0/2,55
+2026-12-18,19:49,key,ochucené pivo,1293421,Gambrinus,57,57,0,,not linked,pre,1/2,1,0,0/2,57
+2026-12-18,19:49,key,ochucené pivo,1479148,Frisco,73,73,0,,not linked,pre,2/2,1,0,0/2,73
+2026-12-18,19:49,key,ochucené pivo,1479153,Frisco,75,75,0,,not linked,pre,2/2,1,0,0/2,75
+2026-12-18,19:49,key,ochucené pivo,1479156,Frisco,76,76,0,,not linked,pre,2/2,1,0,0/2,76
+2026-12-18,19:49,key,ochucené pivo,1479149,Frisco,79,79,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,79
+2026-12-18,19:49,key,ochucené pivo,1455273,Frisco,82,82,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,82
+2026-12-18,19:49,key,ochucené pivo,1479161,Birell,88,88,0,longtermAction -12%,current,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,ochucené pivo,1479159,Birell,89,89,0,longtermAction -12%,planned,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,ochucené pivo,1479155,Frisco,96,96,0,longtermAction -13%,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,pilsner urquell,1377729,Pilsner Urquell,4,1,1,longtermAction -10%,current,pre,1/2,1,0,0/2,4
+2026-12-18,19:49,key,pilsner urquell,1455268,Pilsner Urquell,1,1,0,longtermAction -13%,current,pre,1/2,1,0,0/2,1
+2026-12-18,19:49,key,pilsner urquell,1320947,Pilsner Urquell,1,2,0,longtermAction -9%,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,pilsner urquell,734585,Pilsner Urquell,2,3,0,,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,pilsner urquell,1442532,Pilsner Urquell,9,10,0,,current,pre,2/2,1,0,0/2,9
+2026-12-18,19:49,key,pivo,734585,Pilsner Urquell,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,pivo,1455268,Pilsner Urquell,2,2,0,longtermAction -13%,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,pivo,1320947,Pilsner Urquell,3,3,0,longtermAction -9%,current,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,pivo,1457714,Gambrinus,6,6,0,,current,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,pivo,1377729,Pilsner Urquell,14,14,0,longtermAction -10%,current,pre,2/2,1,0,0/2,14
+2026-12-18,19:49,key,pivo,1455270,Velkopopovický Kozel,17,17,0,,current,pre,2/2,1,0,0/2,17
+2026-12-18,19:49,key,pivo,1457708,Proud,20,20,0,longtermAction -6%,current,pre,2/2,1,0,0/2,20
+2026-12-18,19:49,key,pivo,1479152,Velkopopovický Kozel,24,24,0,,current,pre,2/2,1,0,0/2,24
+2026-12-18,19:49,key,pivo,1293421,Gambrinus,27,27,0,,current,pre,2/2,1,0,0/2,27
+2026-12-18,19:49,key,pivo,1320959,Primus,36,36,0,longtermAction -12%,not linked,pre,2/2,1,0,0/2,36
+2026-12-18,19:49,key,pivo,1455267,Radegast,37,37,0,,current,pre,2/2,1,0,0/2,37
+2026-12-18,19:49,key,pivo,1320999,Radegast,40,40,0,,planned,pre,2/2,1,0,0/2,40
+2026-12-18,19:49,key,pivo,1457706,Proud,42,42,0,longtermAction -23%,not linked,pre,2/2,1,0,0/2,42
+2026-12-18,19:49,key,pivo,1464715,Radegast,43,43,0,longtermAction -15%,current,pre,2/2,1,0,0/2,43
+2026-12-18,19:49,key,pivo,1457704,Radegast,54,54,0,,planned,pre,2/2,1,0,0/2,54
+2026-12-18,19:49,key,pivo,1320951,Excelent,55,55,0,longtermAction -11%,not linked,pre,2/2,1,0,0/2,55
+2026-12-18,19:49,key,pivo,1320989,Klasik,58,58,0,,not linked,pre,2/2,1,0,0/2,58
+2026-12-18,19:49,key,pivo,1457709,Radegast,60,60,0,longtermAction -10%,current,pre,2/2,1,0,0/2,60
+2026-12-18,19:49,key,pivo,1293415,Velkopopovický Kozel,73,73,0,,planned,pre,2/2,1,0,0/2,73
+2026-12-18,19:49,key,pivo,733491,Gambrinus,75,75,0,,current,pre,2/2,1,0,0/2,75
+2026-12-18,19:49,key,pivo,1462437,Elektrárna,78,78,0,,current,pre,2/2,1,0,0/2,78
+2026-12-18,19:49,key,pivo,1479151,Velkopopovický Kozel,81,81,0,longtermAction -8%,current,pre,2/2,1,0,0/2,81
+2026-12-18,19:49,key,pivo,1421860,Peroni,85,85,0,longtermAction -14%,current,pre,2/2,1,0,0/2,85
+2026-12-18,19:49,key,pivo,1311209,Gambrinus,101,101,0,longtermAction -12%,current,pre,2/2,1,0,0/2,101
+2026-12-18,19:49,key,pivo,1320949,Gambrinus,104,104,0,longtermAction -7%,current,pre,2/2,1,0,0/2,104
+2026-12-18,19:49,key,pivo,1320945,Velkopopovický Kozel,109,109,0,,planned,pre,2/2,1,0,0/2,109
+2026-12-18,19:49,key,pivo,762961,Birell,116,116,0,,current,pre,2/2,1,0,0/2,116
+2026-12-18,19:49,key,pivo,1325149,Radegast,117,117,0,longtermAction -7%,current,pre,2/2,1,0,0/2,117
+2026-12-18,19:49,key,pivo,1479154,Velkopopovický Kozel,121,121,0,longtermAction -11%,current,pre,2/2,1,0,0/2,121
+2026-12-18,19:49,key,pivo,1480131,Proud,127,127,0,,current,pre,2/2,1,0,0/2,127
+2026-12-18,19:49,key,pivo,734663,Birell,138,138,0,,current,pre,2/2,1,0,0/2,138
+2026-12-18,19:49,key,pivo,1479160,Birell,160,160,0,,not linked,pre,2/2,1,0,0/2,160
+2026-12-18,19:49,key,pivo,1462439,Elektrárna,163,163,0,,current,pre,2/2,1,0,0/2,163
+2026-12-18,19:49,key,pivo,1294219,Birell,170,170,0,longtermAction -6%,current,pre,2/2,1,0,0/2,170
+2026-12-18,19:49,key,pivo,1464713,Velkopopovický Kozel,171,171,0,,current,pre,2/2,1,0,0/2,171
+2026-12-18,19:49,key,pivo,1462434,Elektrárna,172,172,0,,current,pre,2/2,1,0,0/2,172
+2026-12-18,19:49,key,pivo,1457711,Birell,175,175,0,,current,pre,2/2,1,0,0/2,175
+2026-12-18,19:49,key,pivo,1473384,Elektrárna,176,176,0,longtermAction -21%,current,pre,2/2,1,0,0/2,176
+2026-12-18,19:49,key,pivo,1462435,Elektrárna,178,178,0,,current,pre,2/2,1,0,0/2,178
+2026-12-18,19:49,key,pivo,1311213,Birell,183,183,0,,current,pre,2/2,1,0,0/2,183
+2026-12-18,19:49,key,pivo,1479148,Frisco,184,184,0,,not linked,pre,2/2,1,0,0/2,184
+2026-12-18,19:49,key,pivo,1442540,Birell,185,185,0,sale -15%,current,pre,2/2,1,0,0/2,185
+2026-12-18,19:49,key,pivo,1479153,Frisco,189,189,0,,not linked,pre,2/2,1,0,0/2,189
+2026-12-18,19:49,key,pivo,1479156,Frisco,194,194,0,,not linked,pre,2/2,1,0,0/2,194
+2026-12-18,19:49,key,pivo,1479158,Birell,196,196,0,,not linked,pre,2/2,1,0,0/2,196
+2026-12-18,19:49,key,pivo plech,1320947,Pilsner Urquell,1,1,0,longtermAction -9%,not linked,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,pivo plech,1455268,Pilsner Urquell,3,3,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,pivo plech,1457714,Gambrinus,4,4,0,,planned,pre,2/2,1,0,0/2,4
+2026-12-18,19:49,key,pivo plech,1455270,Velkopopovický Kozel,6,6,0,,planned,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,pivo plech,1320951,Excelent,14,14,0,longtermAction -11%,not linked,pre,2/2,1,0,0/2,14
+2026-12-18,19:49,key,pivo plech,1464715,Radegast,23,23,0,longtermAction -15%,planned,pre,2/2,1,0,0/2,23
+2026-12-18,19:49,key,pivo plech,1293415,Velkopopovický Kozel,26,26,0,,not linked,pre,2/2,1,0,0/2,26
+2026-12-18,19:49,key,pivo plech,1320949,Gambrinus,32,32,0,longtermAction -7%,not linked,pre,2/2,1,0,0/2,32
+2026-12-18,19:49,key,pivo plech,1320945,Velkopopovický Kozel,34,34,0,,not linked,pre,2/2,1,0,0/2,34
+2026-12-18,19:49,key,pivo plech,1457706,Proud,38,38,0,longtermAction -23%,not linked,pre,2/2,1,0,0/2,38
+2026-12-18,19:49,key,pivo plech,1325149,Radegast,42,42,0,longtermAction -7%,planned,pre,2/2,1,0,0/2,42
+2026-12-18,19:49,key,pivo plech,1462437,Elektrárna,46,46,0,,not linked,pre,2/2,1,0,0/2,46
+2026-12-18,19:49,key,pivo plech,1479154,Velkopopovický Kozel,47,47,0,longtermAction -11%,not linked,pre,2/2,1,0,0/2,47
+2026-12-18,19:49,key,pivo plech,1457704,Radegast,50,50,0,,not linked,pre,2/2,1,0,0/2,50
+2026-12-18,19:49,key,pivo plech,1480131,Proud,58,58,0,,not linked,pre,2/2,1,0,0/2,58
+2026-12-18,19:49,key,pivo plech,1442540,Birell,70,70,0,sale -15%,planned,pre,2/2,1,0,0/2,70
+2026-12-18,19:49,key,pivo plech,1479160,Birell,74,74,0,,not linked,pre,2/2,1,0,0/2,74
+2026-12-18,19:49,key,pivo plech,1464713,Velkopopovický Kozel,82,82,0,,not linked,pre,2/2,1,0,0/2,82
+2026-12-18,19:49,key,pivo plech,1294219,Birell,83,83,0,longtermAction -6%,not linked,pre,2/2,1,0,0/2,83
+2026-12-18,19:49,key,pivo plech,1461276,Birell,85,85,0,sale -15%,planned,pre,2/2,1,0,0/2,85
+2026-12-18,19:49,key,pivo plech,1311213,Birell,89,89,0,,not linked,pre,2/2,1,0,0/2,89
+2026-12-18,19:49,key,pivo plech,1462439,Elektrárna,90,90,0,,not linked,pre,2/2,1,0,0/2,90
+2026-12-18,19:49,key,pivo plech,1479156,Frisco,91,91,0,,not linked,pre,2/2,1,0,0/2,91
+2026-12-18,19:49,key,pivo plech,1479158,Birell,93,93,0,,not linked,pre,2/2,1,0,0/2,93
+2026-12-18,19:49,key,pivo plech,1442539,Birell,98,98,0,sale -15%,not linked,pre,2/2,1,0,0/2,98
+2026-12-18,19:49,key,pivo plech,1457711,Birell,99,99,0,,not linked,pre,2/2,1,0,0/2,99
+2026-12-18,19:49,key,pivo plech,1479157,Frisco,102,102,0,,not linked,pre,2/2,1,0,0/2,102
+2026-12-18,19:49,key,pivo plech,732997,Birell,104,104,0,,not linked,pre,2/2,1,0,0/2,104
+2026-12-18,19:49,key,pivo plech,1473384,Elektrárna,107,107,0,longtermAction -21%,not linked,pre,2/2,1,0,0/2,107
+2026-12-18,19:49,key,pivo plech,1455271,Frisco,116,116,0,,not linked,pre,2/2,1,0,0/2,116
+2026-12-18,19:49,key,pivo plech,1482160,Velkopopovický Kozel,117,117,0,,not linked,pre,2/2,1,0,0/2,117
+2026-12-18,19:49,key,pivo plech,1461277,Birell,126,126,0,sale -15%,planned,pre,2/2,1,0,0/2,126
+2026-12-18,19:49,key,pivo plech,1479149,Frisco,127,127,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,127
+2026-12-18,19:49,key,pivo plech,1455273,Frisco,128,128,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,128
+2026-12-18,19:49,key,pivo plech,1438192,Birell,146,146,0,,not linked,pre,2/2,1,0,0/2,146
+2026-12-18,19:49,key,pivo plech,1420722,Birell,152,152,0,,not linked,pre,2/2,1,0,0/2,152
+2026-12-18,19:49,key,pivo plech,1482158,Velkopopovický Kozel,153,153,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,153
+2026-12-18,19:49,key,pivo plech,1469181,Birell,166,166,0,,not linked,pre,2/2,1,0,0/2,166
+2026-12-18,19:49,key,pivo plech,1479150,Birell,169,169,0,longtermAction -9%,not linked,pre,2/2,1,0,0/2,169
+2026-12-18,19:49,key,pivo plech,1482159,Velkopopovický Kozel,170,170,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,170
+2026-12-18,19:49,key,pivo plech,1469182,Birell,172,172,0,longtermAction -18%,not linked,pre,2/2,1,0,0/2,172
+2026-12-18,19:49,key,pivo plech,1471176,Elektrárna,185,185,0,longtermAction -16%,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,pivo plech,1471175,Elektrárna,188,188,0,,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,pivo plech,1479161,Birell,199,199,0,longtermAction -12%,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,pivo v plechovce,1320947,Pilsner Urquell,1,1,0,longtermAction -9%,planned,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,pivo v plechovce,1455268,Pilsner Urquell,2,2,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,pivo v plechovce,1457714,Gambrinus,3,3,0,,planned,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,pivo v plechovce,1455270,Velkopopovický Kozel,8,8,0,,planned,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,pivo v plechovce,1457706,Proud,18,18,0,longtermAction -23%,current,pre,2/2,1,0,0/2,18
+2026-12-18,19:49,key,pivo v plechovce,1464715,Radegast,23,23,0,longtermAction -15%,planned,pre,2/2,1,0,0/2,23
+2026-12-18,19:49,key,pivo v plechovce,1320951,Excelent,35,35,0,longtermAction -11%,planned,pre,2/2,1,0,0/2,35
+2026-12-18,19:49,key,pivo v plechovce,1479154,Velkopopovický Kozel,39,39,0,longtermAction -11%,planned,pre,2/2,1,0,0/2,39
+2026-12-18,19:49,key,pivo v plechovce,1320949,Gambrinus,47,47,0,longtermAction -7%,not linked,pre,2/2,1,0,0/2,47
+2026-12-18,19:49,key,pivo v plechovce,1293415,Velkopopovický Kozel,54,54,0,,planned,pre,2/2,1,0,0/2,54
+2026-12-18,19:49,key,pivo v plechovce,1320945,Velkopopovický Kozel,55,55,0,,planned,pre,2/2,1,0,0/2,55
+2026-12-18,19:49,key,pivo v plechovce,1325149,Radegast,57,57,0,longtermAction -7%,planned,pre,2/2,1,0,0/2,57
+2026-12-18,19:49,key,pivo v plechovce,1473383,Elektrárna,59,59,0,longtermAction -26%,not linked,pre,2/2,1,0,0/2,59
+2026-12-18,19:49,key,pivo v plechovce,1480131,Proud,62,62,0,,planned,pre,2/2,1,0,0/2,62
+2026-12-18,19:49,key,pivo v plechovce,1462437,Elektrárna,62,62,0,,not linked,pre,2/2,1,0,0/2,62
+2026-12-18,19:49,key,pivo v plechovce,1479160,Birell,67,67,0,,planned,pre,2/2,1,0,0/2,67
+2026-12-18,19:49,key,pivo v plechovce,1442540,Birell,73,73,0,sale -15%,planned,pre,2/2,1,0,0/2,73
+2026-12-18,19:49,key,pivo v plechovce,1464713,Velkopopovický Kozel,76,76,0,,planned,pre,2/2,1,0,0/2,76
+2026-12-18,19:49,key,pivo v plechovce,1479158,Birell,80,80,0,,planned,pre,2/2,1,0,0/2,80
+2026-12-18,19:49,key,pivo v plechovce,1461276,Birell,84,84,0,sale -15%,planned,pre,2/2,1,0,0/2,84
+2026-12-18,19:49,key,pivo v plechovce,1479150,Birell,95,95,0,longtermAction -9%,planned,pre,2/2,1,0,0/2,95
+2026-12-18,19:49,key,pivo v plechovce,1471176,Elektrárna,107,107,0,longtermAction -16%,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,pivo v plechovce,1471175,Elektrárna,108,108,0,,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,pivo v plechovce,1479161,Birell,115,115,0,longtermAction -12%,planned,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,plzeň,1377729,Pilsner Urquell,4,1,1,longtermAction -10%,not linked,pre,1/2,1,0,0/2,4
+2026-12-18,19:49,key,plzeň,1455268,Pilsner Urquell,1,1,0,longtermAction -13%,not linked,pre,1/2,1,0,0/2,1
+2026-12-18,19:49,key,plzeň,1320947,Pilsner Urquell,1,2,0,longtermAction -9%,not linked,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,plzeň,734585,Pilsner Urquell,2,3,0,,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,plzeň,1442532,Pilsner Urquell,9,10,0,,current,pre,2/2,1,0,0/2,9
+2026-12-18,19:49,key,plzeň,1320999,Radegast,10,11,0,,not linked,pre,2/2,1,0,0/2,10
+2026-12-18,19:49,key,plzeň,1457708,Proud,11,12,0,longtermAction -6%,not linked,pre,2/2,1,0,0/2,11
+2026-12-18,19:49,key,plzeň,1457706,Proud,12,13,0,longtermAction -23%,not linked,pre,2/2,1,0,0/2,12
+2026-12-18,19:49,key,plzeň,1479151,Velkopopovický Kozel,13,14,0,longtermAction -8%,not linked,pre,2/2,1,0,0/2,13
+2026-12-18,19:49,key,plzeň,1311209,Gambrinus,18,19,0,longtermAction -12%,not linked,pre,2/2,1,0,0/2,18
+2026-12-18,19:49,key,plzeň,1483039,Elektrárna,20,21,0,longtermAction -25%,not linked,pre,2/2,1,0,0/2,20
+2026-12-18,19:49,key,plzeň,1479160,Birell,21,22,0,,not linked,pre,2/2,1,0,0/2,21
+2026-12-18,19:49,key,plzeň,1483038,Elektrárna,23,24,0,longtermAction -25%,not linked,pre,2/2,1,0,0/2,23
+2026-12-18,19:49,key,plzeň,1483040,Elektrárna,24,25,0,longtermAction -25%,not linked,pre,2/2,1,0,0/2,24
+2026-12-18,19:49,key,plzeň,1479158,Birell,25,26,0,,not linked,pre,2/2,1,0,0/2,25
+2026-12-18,19:49,key,plzeň,1462435,Elektrárna,26,27,0,,not linked,pre,2/2,1,0,0/2,26
+2026-12-18,19:49,key,plzeň,1479148,Frisco,27,28,0,,not linked,pre,2/2,1,0,0/2,27
+2026-12-18,19:49,key,plzeň,1479153,Frisco,28,29,0,,not linked,pre,2/2,1,0,0/2,28
+2026-12-18,19:49,key,plzeň,1462437,Elektrárna,29,30,0,,not linked,pre,2/2,1,0,0/2,29
+2026-12-18,19:49,key,plzeň,1479157,Frisco,30,31,0,,not linked,pre,2/2,1,0,0/2,30
+2026-12-18,19:49,key,plzeň,1479156,Frisco,31,32,0,,not linked,pre,2/2,1,0,0/2,31
+2026-12-18,19:49,key,plzeň,1479150,Birell,32,33,0,longtermAction -9%,not linked,pre,2/2,1,0,0/2,32
+2026-12-18,19:49,key,plzeň,1482158,Velkopopovický Kozel,33,34,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,33
+2026-12-18,19:49,key,plzeň,1479149,Frisco,34,35,0,longtermAction -13%,not linked,pre,2/2,1,0,0/2,34
+2026-12-18,19:49,key,plzeň,1480131,Proud,35,36,0,,not linked,pre,2/2,1,0,0/2,35
+2026-12-18,19:49,key,plzeň,735393,Velkopopovický Kozel,36,37,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,36
+2026-12-18,19:49,key,plzeň,1479161,Birell,37,38,0,longtermAction -12%,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,plzeň,1479159,Birell,38,39,0,longtermAction -12%,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,plzeň,1479155,Frisco,39,40,0,longtermAction -13%,not linked,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,radegast,1320999,Radegast,1,1,0,,not linked,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,radegast,1325149,Radegast,2,2,0,longtermAction -7%,not linked,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,radegast,1457704,Radegast,3,3,0,,not linked,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,radegast,1464715,Radegast,4,4,0,longtermAction -15%,current,pre,2/2,1,0,0/2,4
+2026-12-18,19:49,key,radegast,1457709,Radegast,5,5,0,longtermAction -10%,current,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,radegast,1455267,Radegast,6,6,0,,current,pre,2/2,1,0,0/2,6
+2026-12-18,19:49,key,radegast,1442533,Radegast,7,7,0,,not linked,pre,2/2,1,0,0/2,7
+2026-12-18,19:49,key,radegast,1325145,Radegast,8,8,0,,current,pre,2/2,1,0,0/2,8
+2026-12-18,19:49,key,radler,1479158,Birell,1,1,0,,current,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,radler,1294219,Birell,2,2,0,longtermAction -6%,current,pre,2/2,1,0,0/2,2
+2026-12-18,19:49,key,radler,732997,Birell,3,3,0,,current,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,radler,1479150,Birell,15,15,0,longtermAction -9%,current,pre,2/2,1,0,0/2,15
+2026-12-18,19:49,key,radler,1479160,Birell,25,25,0,,planned,pre,2/2,1,0,0/2,25
+2026-12-18,19:49,key,radler,1311213,Birell,30,30,0,,planned,pre,2/2,1,0,0/2,30
+2026-12-18,19:49,key,radler,1482160,Velkopopovický Kozel,32,32,0,,planned,pre,2/2,1,0,0/2,32
+2026-12-18,19:49,key,radler,1457711,Birell,34,34,0,,planned,pre,2/2,1,0,0/2,34
+2026-12-18,19:49,key,radler,1438192,Birell,35,35,0,,planned,pre,2/2,1,0,0/2,35
+2026-12-18,19:49,key,radler,1457708,Proud,36,36,0,longtermAction -6%,planned,pre,2/2,1,0,0/2,36
+2026-12-18,19:49,key,radler,1482158,Velkopopovický Kozel,37,37,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,37
+2026-12-18,19:49,key,radler,1457706,Proud,40,40,0,longtermAction -23%,planned,pre,2/2,1,0,0/2,40
+2026-12-18,19:49,key,radler,1469181,Birell,41,41,0,,planned,pre,2/2,1,0,0/2,41
+2026-12-18,19:49,key,radler,1420722,Birell,41,41,0,,planned,pre,2/2,1,0,0/2,41
+2026-12-18,19:49,key,radler,1469182,Birell,43,43,0,longtermAction -18%,planned,pre,2/2,1,0,0/2,43
+2026-12-18,19:49,key,radler,1482159,Velkopopovický Kozel,45,45,0,longtermAction -10%,planned,pre,2/2,1,0,0/2,45
+2026-12-18,19:49,key,radler,1480131,Proud,46,46,0,,planned,pre,2/2,1,0,0/2,46
+2026-12-18,19:49,key,radler,1479161,Birell,47,47,0,longtermAction -12%,planned,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,radler,1479159,Birell,48,48,0,longtermAction -12%,planned,pre,2/2,0,0,0/2,
+2026-12-18,19:49,key,světlé pivo,1455268,Pilsner Urquell,,1,1,longtermAction -13%,not linked,pre,0/2,1,0,0/2,
+2026-12-18,19:49,key,světlé pivo,1320947,Pilsner Urquell,1,2,0,longtermAction -9%,not linked,pre,2/2,1,0,0/2,1
+2026-12-18,19:49,key,světlé pivo,734585,Pilsner Urquell,3,4,0,,not linked,pre,2/2,1,0,0/2,3
+2026-12-18,19:49,key,světlé pivo,1455270,Velkopopovický Kozel,5,6,0,,current,pre,2/2,1,0,0/2,5
+2026-12-18,19:49,key,světlé pivo,762961,Birell,7,8,0,,not linked,pre,2/2,1,0,0/2,7
+2026-12-18,19:49,key,světlé pivo,1461276,Birell,14,15,0,sale -15%,current,pre,2/2,1,0,0/2,14
+2026-12-18,19:49,key,světlé pivo,1464715,Radegast,20,21,0,longtermAction -15%,current,pre,2/2,1,0,0/2,20
+2026-12-18,19:49,key,světlé pivo,1320959,Primus,22,23,0,longtermAction -12%,not linked,pre,2/2,1,0,0/2,22
+2026-12-18,19:49,key,světlé pivo,1455267,Radegast,24,25,0,,current,pre,2/2,1,0,0/2,24
+2026-12-18,19:49,key,světlé pivo,1320989,Klasik,25,26,0,,not linked,pre,2/2,1,0,0/2,25
+2026-12-18,19:49,key,světlé pivo,1479152,Velkopopovický Kozel,29,30,0,,not linked,pre,2/2,1,0,0/2,29
+2026-12-18,19:49,key,světlé pivo,1421860,Peroni,35,36,0,longtermAction -14%,current,pre,2/2,1,0,0/2,35
+2026-12-18,19:49,key,světlé pivo,1442540,Birell,36,37,0,sale -15%,not linked,pre,2/2,1,0,0/2,36
+2026-12-18,19:49,key,světlé pivo,1293421,Gambrinus,42,43,0,,not linked,pre,2/2,1,0,0/2,42
+2026-12-18,19:49,key,světlé pivo,1461277,Birell,47,48,0,sale -15%,current,pre,2/2,1,0,0/2,47
+2026-12-18,19:49,key,světlé pivo,1377729,Pilsner Urquell,54,55,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,54
+2026-12-18,19:49,key,světlé pivo,1320945,Velkopopovický Kozel,71,72,0,,not linked,pre,2/2,1,0,0/2,71
+2026-12-18,19:49,key,světlé pivo,1479154,Velkopopovický Kozel,73,74,0,longtermAction -11%,not linked,pre,2/2,1,0,0/2,73
+2026-12-18,19:49,key,světlé pivo,1320951,Excelent,96,97,0,longtermAction -11%,not linked,pre,2/2,1,0,0/2,96
+2026-12-18,19:49,key,světlé pivo,1457709,Radegast,97,98,0,longtermAction -10%,not linked,pre,2/2,1,0,0/2,97
+2026-12-18,19:49,key,světlé pivo,1442533,Radegast,101,102,0,,current,pre,2/2,1,0,0/2,101
+2026-12-18,19:49,key,světlé pivo,1325149,Radegast,102,103,0,longtermAction -7%,not linked,pre,2/2,1,0,0/2,102
+2026-12-18,19:49,key,světlé pivo,735381,Velkopopovický Kozel,118,119,0,longtermAction -11%,not linked,pre,2/2,1,0,0/2,118
+2026-12-18,19:49,key,světlé pivo,1325145,Radegast,121,122,0,,not linked,pre,2/2,1,0,0/2,121
