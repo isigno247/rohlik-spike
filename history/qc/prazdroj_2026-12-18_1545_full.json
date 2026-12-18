@@ -1,0 +1,44 @@
+{
+ "run": "2026-12-18 15:45 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 62812,
+ "incomplete_lists": [
+  "česká (1969/3674)",
+  "české (1965/3720)",
+  "český (1974/3495)",
+  "ochucené (1187/1190)",
+  "ovocný (949/954)",
+  "pro ženy (295/298)",
+  "speciál (563/568)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "nealko pivo",
+    1
+   ],
+   [
+    "pivo",
+    1
+   ],
+   [
+    "pivo plech",
+    1
+   ],
+   [
+    "radler",
+    1
+   ],
+   [
+    "birell",
+    0
+   ]
+  ]
+ }
+}
