@@ -1,0 +1,43 @@
+{
+ "run": "2026-12-19 14:54 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 62847,
+ "incomplete_lists": [
+  "česká (1976/3670)",
+  "české (1974/3716)",
+  "český (1984/3492)",
+  "ochucené (1186/1190)",
+  "ovocné (1029/1034)",
+  "speciál (561/565)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "pilsner urquell",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ],
+   [
+    "birell",
+    0
+   ],
+   [
+    "cider",
+    0
+   ]
+  ]
+ }
+}
