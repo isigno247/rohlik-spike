@@ -1,0 +1,36 @@
+{
+ "run": "2026-12-20 19:16 key",
+ "warehouse": 8791,
+ "queries": 21,
+ "searches": 42,
+ "raw_rows": 4433,
+ "incomplete_lists": [],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "birell",
+    1
+   ],
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "ležák",
+    1
+   ],
+   [
+    "pilsner urquell",
+    1
+   ]
+  ]
+ }
+}
