@@ -1,0 +1,44 @@
+{
+ "run": "2026-12-20 15:08 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 62830,
+ "incomplete_lists": [
+  "bez cukru (353/356)",
+  "česká (1987/3668)",
+  "české (1983/3714)",
+  "český (1997/3491)",
+  "ochucené (1184/1189)",
+  "ovocné (1032/1037)",
+  "ovocný (949/952)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "birell",
+    1
+   ],
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "nealko pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ]
+  ]
+ }
+}
