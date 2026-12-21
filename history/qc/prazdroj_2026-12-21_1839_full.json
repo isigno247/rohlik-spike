@@ -1,0 +1,45 @@
+{
+ "run": "2026-12-21 18:39 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 62548,
+ "incomplete_lists": [
+  "5 l (402/405)",
+  "česká (1981/3667)",
+  "české (1978/3711)",
+  "český (1979/3493)",
+  "grilování (622/626)",
+  "ochucené (1182/1185)",
+  "ovocné (1031/1034)",
+  "ovocný (946/949)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "nealko pivo",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ],
+   [
+    "pivo plech",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ]
+  ]
+ }
+}
