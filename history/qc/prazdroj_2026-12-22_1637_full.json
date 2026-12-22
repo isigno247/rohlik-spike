@@ -1,0 +1,43 @@
+{
+ "run": "2026-12-22 16:37 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 62440,
+ "incomplete_lists": [
+  "česká (1975/3663)",
+  "české (1975/3708)",
+  "český (1977/3489)",
+  "nápoj (962/965)",
+  "ochucené (1181/1184)",
+  "ovocná (950/953)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "ochucené pivo",
+    2
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "pivo plech",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ],
+   [
+    "birell",
+    0
+   ]
+  ]
+ }
+}
