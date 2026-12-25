@@ -1,0 +1,47 @@
+{
+ "run": "2026-12-25 16:30 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 61660,
+ "incomplete_lists": [
+  "5 l (397/401)",
+  "česká (1974/3617)",
+  "české (1975/3657)",
+  "český (1982/3450)",
+  "drink (862/866)",
+  "grilování (623/626)",
+  "ochucené (1174/1180)",
+  "ovocná (950/953)",
+  "ovocné (1025/1030)",
+  "speciál (542/546)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "nealko",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ],
+   [
+    "pivo v plechovce",
+    1
+   ],
+   [
+    "světlé pivo",
+    1
+   ]
+  ]
+ }
+}
