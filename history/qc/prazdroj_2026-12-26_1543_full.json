@@ -1,0 +1,41 @@
+{
+ "run": "2026-12-26 15:43 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 61618,
+ "incomplete_lists": [
+  "česká (1977/3601)",
+  "české (1985/3643)",
+  "český (1988/3439)",
+  "ochucené (1175/1179)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "ležák",
+    1
+   ],
+   [
+    "nealko pivo",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ]
+  ]
+ }
+}
