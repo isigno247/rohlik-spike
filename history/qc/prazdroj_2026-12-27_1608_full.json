@@ -1,0 +1,42 @@
+{
+ "run": "2026-12-27 16:08 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 61570,
+ "incomplete_lists": [
+  "česká (1982/3594)",
+  "české (1962/3637)",
+  "český (1989/3433)",
+  "ovocné (1023/1026)",
+  "zelený (730/733)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "birell",
+    1
+   ],
+   [
+    "frisco",
+    1
+   ],
+   [
+    "nealko pivo",
+    1
+   ],
+   [
+    "světlé pivo",
+    1
+   ],
+   [
+    "cider",
+    0
+   ]
+  ]
+ }
+}
