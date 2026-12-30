@@ -1,0 +1,42 @@
+{
+ "run": "2026-12-30 16:50 full",
+ "warehouse": 8791,
+ "queries": 634,
+ "searches": 655,
+ "raw_rows": 61471,
+ "incomplete_lists": [
+  "česká (1982/3606)",
+  "české (1981/3651)",
+  "český (1988/3443)",
+  "ochucené (1173/1177)",
+  "speciál (534/539)"
+ ],
+ "failed": [],
+ "retried": [],
+ "session_agreement": {
+  "queries": 21,
+  "median_diff": 0,
+  "worst": [
+   [
+    "černé pivo",
+    1
+   ],
+   [
+    "gambrinus",
+    1
+   ],
+   [
+    "nealkoholické pivo",
+    1
+   ],
+   [
+    "ochucené pivo",
+    1
+   ],
+   [
+    "pivo",
+    1
+   ]
+  ]
+ }
+}
